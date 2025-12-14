@@ -1,0 +1,88 @@
+CGPA CALCULATION TEMPLATE INSTRUCTIONS
+
+This template recreates the exact format from your reference image.
+
+HOW TO USE IN EXCEL:
+1. Open the CSV file in Excel
+2. Follow the formatting instructions below to match the image exactly
+
+HOW TO USE IN GOOGLE SHEETS:
+1. Import the CSV file
+2. Follow the formatting instructions below
+
+FORMATTING INSTRUCTIONS (to match the image exactly):
+
+HEADER FORMATTING:
+- Merge cells A1:M1 for "PSNA COLLEGE OF ENGINEERING & TECHNOLOGY, DINDIGUL-624622"
+- Merge cells A2:M2 for "(An Autonomous Institution, Affiliated to Anna University, Chennai)"
+- Merge cells A3:M3 for "Department of Electronics Engineering (VLSI Design and Technology)"
+- Merge cells A4:M4 for "I YEAR II SEM RESULT ANALYSIS (AY 2024–2028 BATCH)"
+- Merge cells A5:M5 for "CGPA Calculation Upto II Semester"
+- Center-align all header text
+- Make headers bold (Row 1 and Row 5)
+
+COLUMN FORMATTING:
+- Row 7: Main headers
+  * A7:S.No, B7:SECTION, C7:REG NO, D7:NAME
+  * Merge E7:G7 for "SEM 1 (Credit - 23)"
+  * Merge H7:J7 for "SEM 2 (Credit - 24.5)"
+  * Merge K7:M7 for "FINAL"
+  * Center-align and bold all main headers
+
+- Row 8: Sub-headers
+  * E8:ARREAR COUNT (Sem 1)
+  * F8:TOTAL ARREAR (Sem 1)
+  * G8:SGPA (Sem 1)
+  * H8:ARREAR COUNT (Sem 2)
+  * I8:TOTAL ARREAR (Sem 2)
+  * J8:SGPA (Sem 2)
+  * K8:CGPA UPTO 2nd SEM
+  * L8:Total Arrear Count
+  * M8:Signature
+  * Center-align sub-headers
+
+COLUMN WIDTHS (approximate):
+- A: 8 (S.No)
+- B: 12 (SECTION)
+- C: 15 (REG NO)
+- D: 25 (NAME)
+- E: 18 (ARREAR COUNT Sem 1)
+- F: 18 (TOTAL ARREAR Sem 1)
+- G: 15 (SGPA Sem 1)
+- H: 18 (ARREAR COUNT Sem 2)
+- I: 18 (TOTAL ARREAR Sem 2)
+- J: 15 (SGPA Sem 2)
+- K: 20 (CGPA UPTO 2nd SEM)
+- L: 18 (Total Arrear Count)
+- M: 20 (Signature)
+
+BORDERS:
+- Add borders around the entire table structure
+- Add borders between all cells in the data area
+
+CGPA CALCULATION FORMULA:
+For Excel (starting from row 9):
+=IF(AND(G9>0, J9>0), (G9*23 + J9*24.5)/(23+24.5), "")
+
+For Google Sheets (starting from row 9):
+=IF(AND(G9>0, J9>0), (G9*23 + J9*24.5)/(23+24.5), "")
+
+Where:
+- G9 = SGPA (Sem 1)
+- J9 = SGPA (Sem 2)
+- 23 = Credits for Semester 1
+- 24.5 = Credits for Semester 2
+
+TOTAL ARREAR COUNT FORMULA:
+For Excel/Google Sheets (starting from row 9):
+=E9+H9
+
+Where:
+- E9 = ARREAR COUNT (Sem 1)
+- H9 = ARREAR COUNT (Sem 2)
+
+NOTES:
+- All data rows should be left blank for manual entry
+- The template maintains the exact structure from your reference image
+- Arrear Count columns are included as mandatory requirements
+- Signature column provides space for handwritten signatures

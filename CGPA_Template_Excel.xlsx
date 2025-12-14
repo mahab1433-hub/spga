@@ -1,0 +1,7 @@
+This is a placeholder file. Please create the Excel template using the CSV file and instructions provided.
+
+To create the exact Excel template:
+1. Open CGPA_Calculation_Template.csv in Excel
+2. Follow the detailed formatting instructions in CGPA_Calculation_Instructions.txt
+3. Apply the CGPA formula: =IF(AND(G9>0, J9>0), (G9*23 + J9*24.5)/(23+24.5), "")
+4. Apply the Total Arrear formula: =E9+H9
